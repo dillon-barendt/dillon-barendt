@@ -4,11 +4,9 @@
   <img alt="Dillon Barendt — FULL-STACK SYSTEMS ENGINEER. An animated pipeline moves from idea to model, orchestrate, ship, and observe." src="./assets/system-console-light.svg" width="100%">
 </picture>
 
-I’m a full-stack engineer who turns messy operational problems into reliable products. I work across domain modeling, APIs, event-driven and agentic workflows, provider integrations, data systems, infrastructure, and the interfaces people actually use.
-
 **Give me a hard problem and a blank repo. I can take it from domain model to deployed interface.**
 
-### Selected systems
+### Recently Released
 
 **[BrokerVision](https://github.com/dillon-barendt/brokervision)** — Typed ticketing operations backend with marketplace integrations, finite-state machines, agentic workflows, sync infrastructure, and observability.
 
@@ -21,5 +19,3 @@ I’m a full-stack engineer who turns messy operational problems into reliable p
 ### Operating range
 
 `domain models` · `APIs` · `agents` · `workflows` · `integrations` · `data` · `frontends` · `infrastructure` · `observability`
-
-I’m especially interested in problems that are integration-heavy, operationally messy, or technically ambitious.
