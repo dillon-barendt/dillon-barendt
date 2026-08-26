@@ -8,14 +8,14 @@
 
 ### Recently Released
 
-**[BrokerVision](https://github.com/dillon-barendt/brokervision)** — Typed ticketing operations backend with marketplace integrations, finite-state machines, agentic workflows, sync infrastructure, and observability.
+**[Platform Forge](https://github.com/dillon-barendt/platform-forge)** — Deterministic scaffolding for modern Python platform architectures with configurable templates and AI-driven project generation.
 
-**[Mapi](https://github.com/dillon-barendt/mapi)** — Venue row-map parser, validator, diff engine, and review API built around a real ticketing data problem.
+**[CareerForge](https://github.com/dillon-barendt/career-forge.git)** - AI-native career operations platform that automates software engineering job searches using Notion, Gmail, Google Calendar, and agentic workflows.
 
-**[Platform Forge](https://github.com/dillon-barendt/platform-forge)** — Deterministic Python platform scaffolding with configuration-driven architecture and GitHub governance automation.
+**[VenueMapi](https://github.com/dillon-barendt/mapi)** — Venue row-map parser, validator, diff engine, and review API built around a real ticketing data problem.
 
-**[duratypes](https://github.com/dillon-barendt/duratypes)** — Fast, typed duration primitives for Pydantic, service configuration, and modern Python runtimes.
+**[DuraTypes](https://github.com/dillon-barendt/duratypes)** — Fast, typed duration primitives for Pydantic, service configuration, and modern Python runtimes.
 
-### Operating range
+### Operating Range
 
 `domain models` · `APIs` · `agents` · `workflows` · `integrations` · `data` · `frontends` · `infrastructure` · `observability`
