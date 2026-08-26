@@ -4,8 +4,6 @@
   <img alt="Dillon Barendt — FULL-STACK SYSTEMS ENGINEER. An animated pipeline moves from idea to model, orchestrate, ship, and observe." src="./assets/system-console-light.svg" width="100%">
 </picture>
 
-**Give me a hard problem and a blank repo. I can take it from domain model to deployed interface.**
-
 ### Recently Released
 
 **[Platform Forge](https://github.com/dillon-barendt/platform-forge)** — Deterministic scaffolding for modern Python platform architectures with configurable templates and AI-driven project generation.
