@@ -6,7 +6,7 @@
 
 ### Recently Released
 
-**[Platform Forge](https://github.com/dillon-barendt/platform-forge)** — Deterministic scaffolding for modern Python platform architectures with configurable templates and AI-driven project generation.
+**[PlatformForge](https://github.com/dillon-barendt/platform-forge)** — Deterministic scaffolding for modern Python platform architectures with configurable templates and AI-driven project generation.
 
 **[CareerForge](https://github.com/dillon-barendt/career-forge.git)** - AI-native career operations platform that automates software engineering job searches using Notion, Gmail, Google Calendar, and agentic workflows.
 
