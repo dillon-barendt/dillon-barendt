@@ -1,19 +1,20 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/system-console-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/system-console-light.svg">
-  <img alt="Dillon Barendt — FULL-STACK SYSTEMS ENGINEER. An animated pipeline moves from idea to model, orchestrate, ship, and observe." src="./assets/system-console-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-horizon-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/portfolio-horizon-light.svg">
+  <img src="./assets/portfolio-horizon-dark.svg" width="100%" alt="Dillon Barendt | Platform engineering. Event-driven systems and typed automation.">
 </picture>
 
-### Recently Released
+I’m a platform engineer building **event-driven systems for integration-heavy marketplaces**. At [TicketVision](https://github.com/ticket-vision), I work on the systems that normalize live-event data and keep inventory in sync. My focus is making failures visible and decisions reproducible.
 
-**[PlatformForge](https://github.com/dillon-barendt/platform-forge)** — Deterministic scaffolding for modern Python platform architectures with configurable templates and AI-driven project generation.
+### Selected work
 
-**[CareerForge](https://github.com/dillon-barendt/career-forge.git)** - AI-native career operations platform that automates software engineering job searches using Notion, Gmail, Google Calendar, and agentic workflows.
+| Project | What to look at |
+| :--- | :--- |
+| [Mapi](https://github.com/dillon-barendt/mapi) | A FastAPI case study that turns spreadsheet-shaped venue row maps into validated, diffable data. |
+| [Agentic OpenAI Starter](https://github.com/dillon-barendt/openai-workspace) | Versioned prompts, typed Pydantic AI tools, and traces that show what an agent did. |
+| [DuraTypes](https://github.com/dillon-barendt/duratypes) | Python duration types with consistent validation and serialization. |
+| [CareerForge](https://github.com/dillon-barendt/career-forge) | A personal operations project that connects a job-search workflow across apps. |
 
-**[VenueMapi](https://github.com/dillon-barendt/mapi)** — Venue row-map parser, validator, diff engine, and review API built around a real ticketing data problem.
+**Core tools:** Python, FastAPI, Pydantic, Redis, and Logfire. I use explicit state transitions for work that needs to be repeatable and typed outputs for work that needs judgment.
 
-**[DuraTypes](https://github.com/dillon-barendt/duratypes)** — Fast, typed duration primitives for Pydantic, service configuration, and modern Python runtimes.
-
-### Operating Range
-
-`domain models` · `APIs` · `agents` · `workflows` · `integrations` · `data` · `frontends` · `infrastructure` · `observability`
+[More about me](https://dillonbarendt.online/) · [LinkedIn](https://www.linkedin.com/in/dillon-barendt/)
