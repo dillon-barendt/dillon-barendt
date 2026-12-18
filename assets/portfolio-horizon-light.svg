@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 274" role="img" aria-labelledby="title desc">
+ <title id="title">Dillon Barendt</title><desc id="desc">Event-driven systems  /  Typed automation</desc>
+ <defs><linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#FFFAF2"/><stop offset="1" stop-color="#F4E9DC"/></linearGradient></defs>
+ <rect x="1" y="1" width="1198" height="272" rx="18" fill="url(#bg)" stroke="#C0A893"/>
+ <circle cx="935" cy="123" r="75" fill="none" stroke="#A33E14" stroke-width="1.5" opacity=".45"/>
+ <circle cx="935" cy="123" r="55" fill="#A33E14" opacity=".9"/>
+ <path d="M704 222L781 168 827 191 890 142 945 176 1003 130 1094 193 1160 171V260H704Z" fill="#F4E9DC"/>
+ <path d="M704 222L781 168 827 191 890 142 945 176 1003 130 1094 193 1160 171M781 168l33 55 76-81 9 61 104-73-33 72 124-9-44 40M727 238h437" fill="none" stroke="#C0A893" stroke-width="2"/>
+ <path d="M776 103L851 79 894 91M1018 90l40-24 59 20" fill="none" stroke="#A33E14" stroke-width="1.3" opacity=".8"/>
+ <g fill="#A33E14"><circle cx="776" cy="103" r="3"/><circle cx="851" cy="79" r="3"/><circle cx="1058" cy="66" r="3"/><circle cx="1117" cy="86" r="3"/></g>
+ <rect x="52" y="54" width="24" height="3" rx="1.5" fill="#A33E14"/>
+ <text x="89" y="62" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="21" font-weight="700" letter-spacing="2.8" fill="#A33E14">PLATFORM ENGINEERING</text>
+ <text x="50" y="143" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="70" font-weight="750" fill="#211915">Dillon Barendt</text>
+ <text x="53" y="193" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="28" font-weight="500" fill="#5F4D43">Event-driven systems  /  Typed automation</text>
+ </svg>
